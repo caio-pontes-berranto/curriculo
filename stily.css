@@ -1,0 +1,58 @@
+
+#header {
+background-color: rgb(66, 55, 223);
+margin-top: 50px;
+margin-bottom: 50px;
+
+}
+
+h1,h2,h3{
+ text-transform: uppercase;   
+}
+
+#nameAndTitle{
+text-align: center;
+ background-color: rgb(255, 255, 255);
+ font-family: "Hubballi", cursive;  
+ width: 500px;
+ margin: 0 auto ;
+}
+
+#nameAndTitle h1,h2{
+margin:0;
+}
+
+#contact{
+list-style-type:none ;
+}
+#contact i{
+    width: 30px;
+    color: rgb(85, 19, 207); ;
+}
+
+#conteiner{
+    display: grid;
+    grid-template-columns: 30% auto;
+    grid-column-gap: 20px ;
+}
+
+#content, #sidebar{
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+}
+
+.card h3{
+font-family:"Hubballi";
+}
+
+.card{
+    background-color: rgb(216, 243, 243);
+    font-family:"Montserrat";
+    border: 1px solid rgb(94, 92, 92);
+    border-radius: 15px;
+    padding: 20px;
+}
+
+
+
